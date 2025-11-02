@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My College</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        .navbar-custom {
+            background: linear-gradient(90deg, #0e1423, #254a9b);
+        }
+        .section-heading {
+            margin-bottom: 1.5rem;
+            font-weight: bold;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #64fc94, #525efd);
+            color: white;
+        }
+        .gradient-card {
+            background: linear-gradient(45deg, #43cea2, #185a9d);
+            color: white;
+        }
+        .footer {
+            background: linear-gradient(90deg, #232526, #414345);
+            color: white;
+            padding: 1rem 0;
+        }
+
+    .gallery-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .gallery-item {
+      flex: 1 1 calc(25% - 20px);
+      min-width: 100px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 180px;
+      display: block;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+    }
+
+    
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">My College</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+            <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+            <li class="nav-item"><a class="nav-link" href="#psos">PSOs</a></li>
+            <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Vision Section -->
+    <section id="vision" class="py-5 gradient-bg text-center">
+      <div class="container">
+        <h2 class="section-heading">Vision</h2>
+        <p>To impart quality technical education through research, innovation and teamwork to create professionally superior and ethically strong manpower.</p>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="py-5 bg-light text-center">
+      <div class="container">
+        <h2 class="section-heading">Mission</h2>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">Provide ICT enabled teaching and learning environment.</li>
+          <li class="list-group-item">Enable students to become digital age literates and professionals.</li>
+          <li class="list-group-item">Provide knowledge and skills to succeed as engineers and entrepreneurs.</li>
+          <li class="list-group-item">Prepare graduates for lifelong learning and ethical challenges.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Program Specific Outcomes -->
+    <section id="psos" class="py-5 gradient-bg text-center">
+      <div class="container">
+        <h2 class="section-heading">Program Specific Outcomes (PSOs)</h2>
+        <ul class="list-group list-group-flush text-start mx-auto" style="max-width:800px;">
+          <li class="list-group-item bg-transparent text-white border-white">PSO1: Demonstrate skills and competence in the analysis, design and development of computer-based systems addressing industrial and social issues.</li>
+          <li class="list-group-item bg-transparent text-white border-white">PSO2: Tackle future technological challenges in areas like security, AR, IoT, etc.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Courses Offered -->
+    <section id="courses" class="py-5 text-center bg-light">
+      <div class="container">
+        <h2 class="section-heading">Courses Offered</h2>
+        <div class="row g-3 justify-content-center">
+          <div class="col-md-3"><button class="btn btn-outline-primary w-100">B.Tech - CSE</button></div>
+          <div class="col-md-3"><button class="btn btn-outline-success w-100">B.Tech - AI/ML</button></div>
+          <div class="col-md-3"><button class="btn btn-outline-danger w-100">M.Tech - Cyber Security</button></div>
+          <div class="col-md-3"><button class="btn btn-outline-warning w-100">PhD - Computer Engineering</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Gallery -->
+<section id="gallery" class="py-5 gradient-bg text-center">
+
+    <div class="container">
+    <h2 class="section-heading">Image Gallery of Events</h2>
+
+    <div class="gallery-container">
+      <div class="gallery-item"><img src="e1.jpg" alt="Gallery 1"></div>
+      <div class="gallery-item"><img src="e2.jpg" alt="Gallery 2"></div>
+    
+      <div class="gallery-item"><img src="e3.jpg" alt="Gallery 3"></div>
+      <div class="gallery-item"><img src="e4.jpg" alt="Gallery 4"></div>
+    </div>
+  </div>
+</section>
+
+    <!-- Top Recruiters -->
+<section id="Recruiters" class="py-5 bg-light text-center">
+
+    <div class="container">
+    <h2 class="section-heading">Top Recruiters</h2>
+
+    <div class="gallery-container">
+      <div class="gallery-item"><img src="tcs.png" alt="Gallery 1"></div>
+      <div class="gallery-item"><img src="relience.png" alt="Gallery 2"></div>
+   
+      <div class="gallery-item"><img src="zomato.png" alt="Gallery 3"></div>
+      <div class="gallery-item"><img src="amazon.png" alt="Gallery 4"></div>
+    </div>
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer text-center">
+      <div class="container">
+        © 2025 My College. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
